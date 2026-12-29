@@ -59,7 +59,7 @@ jupyter notebook notebooks/Project1_Social_Media_Engagement.ipynb
 | Path | Content |
 |---|---|
 | `notebooks/` | Full analysis with outputs |
-| `report/` | PDF report |
+| `report/` | Two-page project description and full 4-page report |
 | `charts/`, `results/` | Charts and tables made by the notebook |
 | `data/README.md` | Source, licence note, data dictionary |
 | `docs/viva_notes.md` | Presentation and viva notes |
