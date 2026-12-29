@@ -1,6 +1,6 @@
 # What Instagram content gets attention?
 
-**Project 1, Big Data Analytics** by Muhammad Ali (F2023376095) and Shamraiz Shahbaz Cheema (F2023376245)
+**Project 1, Big Data Analytics** by Shamraiz Shahbaz Cheema (F2023376245)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ShamraizShahbazCheema/social-media-engagement-analysis/blob/main/notebooks/Project1_Social_Media_Engagement.ipynb)
 
